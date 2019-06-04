@@ -9,5 +9,4 @@
   - Wind-up for each flash with the mouse scroll wheel
 - Walls moving/extending backwards
   - Other parts of the hotel "moving" when you aren't looking
-- 
 
